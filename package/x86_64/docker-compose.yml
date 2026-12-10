@@ -1,0 +1,45 @@
+# Strix for TOS 7. Finds working stream URLs for IP cameras (RTSP, HTTP, ...).
+# LIMITED MODE: upstream recommends host networking and the NET_RAW / NET_ADMIN
+# capabilities for ARP and mDNS discovery of cameras. TOS forbids both, so this
+# package only probes the camera IP address you type in (ordinary TCP connections).
+# The camera database is inside the image: the app stores nothing, so there is no
+# data volume. The app has no login: anyone who reaches port 18096 can use it, and
+# the camera credentials you type are sent to the camera from the NAS.
+# Timezone is not set. Chapter 9: the container reads the NAS host timezone.
+# Guide chapter 9: no comments inside the volumes or ports sequences.
+
+version: "3.8"
+
+services:
+  strix:
+    image: eduard256/strix:2.2.0@sha256:e2ad36ccb18b5e01279a478aebe5dbadde82f219666ed54a8852f3d0e259435e
+    container_name: strix
+    restart: unless-stopped
+    user: "65534:65534"
+    ports:
+      - "18096:4567"
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 256M
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:4567/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+x-app-meta:
+  web:
+    port: 18096
+    protocol: http

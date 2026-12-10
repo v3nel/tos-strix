@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Strix"
+auth = "Venel"
+descript = "Strix 可查找 IP 摄像头的可用视频流地址：输入摄像头地址，它会测试 3600 多个品牌的已知 URL 模式（RTSP、HTTP 等）。 开源软件，采用 MIT 许可证。 支持： https://github.com/eduard256/Strix/issues"
+release_note = "1. 首次提供 Strix 2.2.0 的 TOS 7 软件包，镜像已用 SHA-256 固定。</br>2. 网页界面：http://<NAS-IP>:18096"
+important = "受限模式：TOS 禁止主机网络，因此只会探测你输入的摄像头地址（无 ARP 或 mDNS 发现）。应用没有登录功能，也不保存数据。 网页界面：http://<NAS-IP>:18096 需要 DockerEngine。以非 root 用户（UID 65534）运行。 Copyright (c) (c) 2025 eduard256."
+
+[zh-hk]
+name = "Strix"
+auth = "Venel"
+descript = "Strix 可尋找 IP 攝影機的可用串流位址：輸入攝影機位址，它會測試 3600 多個品牌的已知 URL 模式（RTSP、HTTP 等）。 開源軟件，採用 MIT 授權條款。 支援： https://github.com/eduard256/Strix/issues"
+release_note = "1. 首次提供 Strix 2.2.0 的 TOS 7 軟件包，映像已以 SHA-256 固定。</br>2. 網頁介面：http://<NAS-IP>:18096"
+important = "受限模式：TOS 禁止主機網絡，因此只會探測你輸入的攝影機位址（無 ARP 或 mDNS 探索）。應用程式沒有登入功能，也不儲存資料。 網頁介面：http://<NAS-IP>:18096 需要 DockerEngine。以非 root 使用者（UID 65534）執行。 Copyright (c) (c) 2025 eduard256."
+
+[en-us]
+name = "Strix"
+auth = "Venel"
+descript = "Strix finds the working stream URLs of IP cameras: enter a camera address and it tests the known URL patterns of 3,600+ brands (RTSP, HTTP and more). Open source software, MIT license. Support: https://github.com/eduard256/Strix/issues"
+release_note = "1. First TOS 7 package of Strix 2.2.0, image pinned by SHA-256.</br>2. Web interface: http://<NAS-IP>:18096"
+important = "Limited mode: TOS forbids host networking, so only the camera address you type in is probed (no ARP or mDNS discovery). The app has no login and keeps no data. Web interface: http://<NAS-IP>:18096 Requires DockerEngine. Runs as non-root user 65534. Copyright (c) (c) 2025 eduard256."
+
+[ko-kr]
+name = "Strix"
+auth = "Venel"
+descript = "Strix는 IP 카메라의 동작하는 스트림 URL을 찾아 줍니다. 카메라 주소를 입력하면 3,600개 이상 브랜드의 알려진 URL 패턴(RTSP, HTTP 등)을 테스트합니다. 오픈 소스 소프트웨어, MIT 라이선스. 지원: https://github.com/eduard256/Strix/issues"
+release_note = "1. Strix 2.2.0의 첫 TOS 7 패키지이며 이미지는 SHA-256으로 고정되어 있습니다.</br>2. 웹 인터페이스: http://<NAS-IP>:18096"
+important = "제한 모드: TOS는 호스트 네트워크를 금지하므로 입력한 카메라 주소만 탐색합니다(ARP, mDNS 검색 없음). 앱에는 로그인이 없고 데이터를 저장하지 않습니다. 웹 인터페이스: http://<NAS-IP>:18096 DockerEngine이 필요합니다. root가 아닌 사용자(UID 65534)로 실행됩니다. Copyright (c) (c) 2025 eduard256."
+
+[ja-jp]
+name = "Strix"
+auth = "Venel"
+descript = "Strix は、IP カメラの動作するストリーム URL を見つけます。カメラのアドレスを入力すると、3,600 以上のブランドの既知の URL パターン（RTSP、HTTP など）を試します。 オープンソースソフトウェア、MIT ライセンス。 サポート： https://github.com/eduard256/Strix/issues"
+release_note = "1. Strix 2.2.0 の最初の TOS 7 パッケージです。イメージは SHA-256 で固定されています。</br>2. Web インターフェース：http://<NAS-IP>:18096"
+important = "制限モード: TOS はホストネットワークを禁止しているため、入力したカメラのアドレスだけを調べます（ARP / mDNS による探索なし）。ログイン機能はなく、データも保存しません。 Web インターフェース：http://<NAS-IP>:18096 DockerEngine が必要です。非 root ユーザー（UID 65534）で実行されます。 Copyright (c) (c) 2025 eduard256."
+
+[de-de]
+name = "Strix"
+auth = "Venel"
+descript = "Strix findet die funktionierenden Stream-URLs von IP-Kameras: Geben Sie die Adresse einer Kamera ein, und es testet die bekannten URL-Muster von über 3.600 Marken (RTSP, HTTP u. a.). Open-Source-Software, Lizenz MIT. Support: https://github.com/eduard256/Strix/issues"
+release_note = "1. Erstes TOS-7-Paket für Strix 2.2.0, Image per SHA-256 fixiert.</br>2. Weboberfläche: http://<NAS-IP>:18096"
+important = "Eingeschränkter Modus: TOS verbietet das Host-Netzwerk, daher wird nur die eingegebene Kameraadresse geprüft (keine ARP- oder mDNS-Suche). Die App hat keine Anmeldung und speichert keine Daten. Weboberfläche: http://<NAS-IP>:18096 Benötigt DockerEngine. Läuft als Nicht-root-Benutzer 65534. Copyright (c) (c) 2025 eduard256."
+
+[fr-fr]
+name = "Strix"
+auth = "Venel"
+descript = "Strix trouve les URL de flux qui fonctionnent pour les caméras IP : saisissez l'adresse d'une caméra et il teste les modèles d'URL connus de plus de 3 600 marques (RTSP, HTTP, etc.). Logiciel libre, licence MIT. Assistance : https://github.com/eduard256/Strix/issues"
+release_note = "1. Premier paquet TOS 7 de Strix 2.2.0, image épinglée par SHA-256.</br>2. Interface web : http://<NAS-IP>:18096"
+important = "Mode limité : TOS interdit le réseau hôte, seule l'adresse de caméra saisie est sondée (pas de découverte ARP ni mDNS). L'application n'a pas de connexion et ne conserve aucune donnée. Interface web : http://<NAS-IP>:18096 Nécessite DockerEngine. Fonctionne avec l'utilisateur non root 65534. Copyright (c) (c) 2025 eduard256."
+
+[it-it]
+name = "Strix"
+auth = "Venel"
+descript = "Strix trova gli URL di streaming funzionanti delle telecamere IP: inserisci l'indirizzo di una telecamera e prova i modelli di URL noti di oltre 3.600 marchi (RTSP, HTTP e altri). Software open source, licenza MIT. Supporto: https://github.com/eduard256/Strix/issues"
+release_note = "1. Primo pacchetto TOS 7 di Strix 2.2.0, immagine fissata con SHA-256.</br>2. Interfaccia web: http://<NAS-IP>:18096"
+important = "Modalità limitata: TOS vieta la rete host, quindi viene sondato solo l'indirizzo della telecamera inserito (nessuna scoperta ARP o mDNS). L'app non ha un login e non conserva dati. Interfaccia web: http://<NAS-IP>:18096 Richiede DockerEngine. Viene eseguito come utente non root 65534. Copyright (c) (c) 2025 eduard256."
+
+[es-es]
+name = "Strix"
+auth = "Venel"
+descript = "Strix encuentra las URL de transmisión que funcionan en cámaras IP: introduce la dirección de una cámara y prueba los patrones de URL conocidos de más de 3600 marcas (RTSP, HTTP y más). Software de código abierto, licencia MIT. Soporte: https://github.com/eduard256/Strix/issues"
+release_note = "1. Primer paquete TOS 7 de Strix 2.2.0, imagen fijada con SHA-256.</br>2. Interfaz web: http://<NAS-IP>:18096"
+important = "Modo limitado: TOS prohíbe la red del host, así que solo se sondea la dirección de cámara que escribes (sin descubrimiento ARP ni mDNS). La aplicación no tiene inicio de sesión y no guarda datos. Interfaz web: http://<NAS-IP>:18096 Requiere DockerEngine. Se ejecuta como usuario no root 65534. Copyright (c) (c) 2025 eduard256."
+
+[hu-hu]
+name = "Strix"
+auth = "Venel"
+descript = "A Strix megkeresi az IP-kamerák működő adatfolyam-URL-jeit: adja meg a kamera címét, és kipróbálja több mint 3600 márka ismert URL-mintáit (RTSP, HTTP stb.). Nyílt forráskódú szoftver, MIT licenc. Támogatás: https://github.com/eduard256/Strix/issues"
+release_note = "1. A(z) Strix 2.2.0 első TOS 7 csomagja, a kép SHA-256 azonosítóval rögzítve.</br>2. Webes felület: http://<NAS-IP>:18096"
+important = "Korlátozott mód: a TOS tiltja a gazdahálózatot, ezért csak a beírt kameracímet vizsgálja (ARP- és mDNS-felderítés nélkül). Az alkalmazásnak nincs bejelentkezése, és nem tárol adatot. Webes felület: http://<NAS-IP>:18096 DockerEngine szükséges. Nem root felhasználóként (65534) fut. Copyright (c) (c) 2025 eduard256."
+
+[pl-pl]
+name = "Strix"
+auth = "Venel"
+descript = "Strix znajduje działające adresy URL strumieni kamer IP: wpisz adres kamery, a sprawdzi znane wzorce URL ponad 3600 marek (RTSP, HTTP i inne). Oprogramowanie open source, licencja MIT. Wsparcie: https://github.com/eduard256/Strix/issues"
+release_note = "1. Pierwszy pakiet TOS 7 dla Strix 2.2.0, obraz przypięty przez SHA-256.</br>2. Interfejs WWW: http://<NAS-IP>:18096"
+important = "Tryb ograniczony: TOS zabrania sieci hosta, więc sprawdzany jest tylko wpisany adres kamery (bez wykrywania ARP i mDNS). Aplikacja nie ma logowania i nie przechowuje danych. Interfejs WWW: http://<NAS-IP>:18096 Wymaga DockerEngine. Działa jako użytkownik inny niż root (65534). Copyright (c) (c) 2025 eduard256."
+
+[tr-tr]
+name = "Strix"
+auth = "Venel"
+descript = "Strix, IP kameraların çalışan akış URL'lerini bulur: bir kamera adresi girin, 3.600'den fazla markanın bilinen URL kalıplarını (RTSP, HTTP vb.) dener. Açık kaynak yazılım, MIT lisansı. Destek: https://github.com/eduard256/Strix/issues"
+release_note = "1. Strix 2.2.0 için ilk TOS 7 paketi; imaj SHA-256 ile sabitlenmiştir.</br>2. Web arayüzü: http://<NAS-IP>:18096"
+important = "Sınırlı mod: TOS ana bilgisayar ağını yasakladığından yalnızca yazdığınız kamera adresi yoklanır (ARP veya mDNS keşfi yok). Uygulamada oturum açma yoktur ve veri saklamaz. Web arayüzü: http://<NAS-IP>:18096 DockerEngine gerekir. Root olmayan kullanıcıyla (65534) çalışır. Copyright (c) (c) 2025 eduard256."
+
+[ru-ru]
+name = "Strix"
+auth = "Venel"
+descript = "Strix находит рабочие URL потоков IP-камер: введите адрес камеры, и он проверит известные шаблоны URL более 3600 марок (RTSP, HTTP и др.). Программное обеспечение с открытым исходным кодом, лицензия MIT. Поддержка: https://github.com/eduard256/Strix/issues"
+release_note = "1. Первый пакет TOS 7 для Strix 2.2.0, образ закреплён по SHA-256.</br>2. Веб-интерфейс: http://<NAS-IP>:18096"
+important = "Ограниченный режим: TOS запрещает сеть хоста, поэтому проверяется только введённый адрес камеры (без обнаружения по ARP и mDNS). В приложении нет входа, данные не хранятся. Веб-интерфейс: http://<NAS-IP>:18096 Требуется DockerEngine. Работает от пользователя без прав root (65534). Copyright (c) (c) 2025 eduard256."
+
+[pt-pt]
+name = "Strix"
+auth = "Venel"
+descript = "O Strix encontra os URL de transmissão que funcionam em câmaras IP: introduza o endereço de uma câmara e testa os padrões de URL conhecidos de mais de 3600 marcas (RTSP, HTTP e mais). Software de código aberto, licença MIT. Suporte: https://github.com/eduard256/Strix/issues"
+release_note = "1. Primeiro pacote TOS 7 de Strix 2.2.0, imagem fixada por SHA-256.</br>2. Interface web: http://<NAS-IP>:18096"
+important = "Modo limitado: o TOS proíbe a rede do anfitrião, por isso só é sondado o endereço de câmara que introduzir (sem descoberta ARP nem mDNS). A aplicação não tem início de sessão e não guarda dados. Interface web: http://<NAS-IP>:18096 Requer DockerEngine. Executa-se como utilizador não root (65534). Copyright (c) (c) 2025 eduard256."
+
+[cs-cz]
+name = "Strix"
+auth = "Venel"
+descript = "Strix finds the working stream URLs of IP cameras: enter a camera address and it tests the known URL patterns of 3,600+ brands (RTSP, HTTP and more). Open source software, licence MIT. Podpora: https://github.com/eduard256/Strix/issues"
+release_note = "1. První balíček TOS 7 pro Strix 2.2.0, image je připnut pomocí SHA-256.</br>2. Webové rozhraní: http://<NAS-IP>:18096"
+important = "Limited mode: TOS forbids host networking, so only the camera address you type in is probed (no ARP or mDNS discovery). The app has no login and keeps no data. Webové rozhraní: http://<NAS-IP>:18096 Vyžaduje DockerEngine. Běží pod uživatelem bez práv root (65534). Copyright (c) (c) 2025 eduard256."
+
+[da-dk]
+name = "Strix"
+auth = "Venel"
+descript = "Strix finds the working stream URLs of IP cameras: enter a camera address and it tests the known URL patterns of 3,600+ brands (RTSP, HTTP and more). Open source-software, licens MIT. Support: https://github.com/eduard256/Strix/issues"
+release_note = "1. Første TOS 7-pakke til Strix 2.2.0, image fastlåst med SHA-256.</br>2. Webgrænseflade: http://<NAS-IP>:18096"
+important = "Limited mode: TOS forbids host networking, so only the camera address you type in is probed (no ARP or mDNS discovery). The app has no login and keeps no data. Webgrænseflade: http://<NAS-IP>:18096 Kræver DockerEngine. Kører som bruger uden root (65534). Copyright (c) (c) 2025 eduard256."
+
+[nl-nl]
+name = "Strix"
+auth = "Venel"
+descript = "Strix finds the working stream URLs of IP cameras: enter a camera address and it tests the known URL patterns of 3,600+ brands (RTSP, HTTP and more). Opensourcesoftware, licentie MIT. Ondersteuning: https://github.com/eduard256/Strix/issues"
+release_note = "1. Eerste TOS 7-pakket van Strix 2.2.0, image vastgezet met SHA-256.</br>2. Webinterface: http://<NAS-IP>:18096"
+important = "Limited mode: TOS forbids host networking, so only the camera address you type in is probed (no ARP or mDNS discovery). The app has no login and keeps no data. Webinterface: http://<NAS-IP>:18096 Vereist DockerEngine. Draait als gebruiker zonder root (65534). Copyright (c) (c) 2025 eduard256."
+
+[nb-no]
+name = "Strix"
+auth = "Venel"
+descript = "Strix finds the working stream URLs of IP cameras: enter a camera address and it tests the known URL patterns of 3,600+ brands (RTSP, HTTP and more). Åpen kildekode, lisens MIT. Støtte: https://github.com/eduard256/Strix/issues"
+release_note = "1. Første TOS 7-pakke for Strix 2.2.0, imaget er festet med SHA-256.</br>2. Nettgrensesnitt: http://<NAS-IP>:18096"
+important = "Limited mode: TOS forbids host networking, so only the camera address you type in is probed (no ARP or mDNS discovery). The app has no login and keeps no data. Nettgrensesnitt: http://<NAS-IP>:18096 Krever DockerEngine. Kjører som bruker uten root (65534). Copyright (c) (c) 2025 eduard256."
+
+[sv-se]
+name = "Strix"
+auth = "Venel"
+descript = "Strix finds the working stream URLs of IP cameras: enter a camera address and it tests the known URL patterns of 3,600+ brands (RTSP, HTTP and more). Programvara med öppen källkod, licens MIT. Support: https://github.com/eduard256/Strix/issues"
+release_note = "1. Första TOS 7-paketet för Strix 2.2.0, avbilden är fastlåst med SHA-256.</br>2. Webbgränssnitt: http://<NAS-IP>:18096"
+important = "Limited mode: TOS forbids host networking, so only the camera address you type in is probed (no ARP or mDNS discovery). The app has no login and keeps no data. Webbgränssnitt: http://<NAS-IP>:18096 Kräver DockerEngine. Körs som icke-root-användare (65534). Copyright (c) (c) 2025 eduard256."
+
+[el-gr]
+name = "Strix"
+auth = "Venel"
+descript = "Strix finds the working stream URLs of IP cameras: enter a camera address and it tests the known URL patterns of 3,600+ brands (RTSP, HTTP and more). Λογισμικό ανοικτού κώδικα, άδεια MIT. Υποστήριξη: https://github.com/eduard256/Strix/issues"
+release_note = "1. Πρώτο πακέτο TOS 7 για το Strix 2.2.0, η εικόνα είναι καρφωμένη με SHA-256.</br>2. Διεπαφή ιστού: http://<NAS-IP>:18096"
+important = "Limited mode: TOS forbids host networking, so only the camera address you type in is probed (no ARP or mDNS discovery). The app has no login and keeps no data. Διεπαφή ιστού: http://<NAS-IP>:18096 Απαιτεί DockerEngine. Εκτελείται ως χρήστης χωρίς root (65534). Copyright (c) (c) 2025 eduard256."
+
+[ro-ro]
+name = "Strix"
+auth = "Venel"
+descript = "Strix finds the working stream URLs of IP cameras: enter a camera address and it tests the known URL patterns of 3,600+ brands (RTSP, HTTP and more). Software open source, licență MIT. Asistență: https://github.com/eduard256/Strix/issues"
+release_note = "1. Primul pachet TOS 7 pentru Strix 2.2.0, imaginea este fixată prin SHA-256.</br>2. Interfață web: http://<NAS-IP>:18096"
+important = "Limited mode: TOS forbids host networking, so only the camera address you type in is probed (no ARP or mDNS discovery). The app has no login and keeps no data. Interfață web: http://<NAS-IP>:18096 Necesită DockerEngine. Rulează ca utilizator non-root (65534). Copyright (c) (c) 2025 eduard256."
+
+[th-th]
+name = "Strix"
+auth = "Venel"
+descript = "Strix finds the working stream URLs of IP cameras: enter a camera address and it tests the known URL patterns of 3,600+ brands (RTSP, HTTP and more). ซอฟต์แวร์โอเพนซอร์ส ใบอนุญาต MIT การสนับสนุน: https://github.com/eduard256/Strix/issues"
+release_note = "1. แพ็กเกจ TOS 7 รุ่นแรกของ Strix 2.2.0 อิมเมจถูกตรึงด้วย SHA-256</br>2. เว็บอินเทอร์เฟซ: http://<NAS-IP>:18096"
+important = "Limited mode: TOS forbids host networking, so only the camera address you type in is probed (no ARP or mDNS discovery). The app has no login and keeps no data. เว็บอินเทอร์เฟซ: http://<NAS-IP>:18096 ต้องใช้ DockerEngine ทำงานด้วยผู้ใช้ที่ไม่ใช่ root (UID 65534) Copyright (c) (c) 2025 eduard256."
+
+[vi-vn]
+name = "Strix"
+auth = "Venel"
+descript = "Strix finds the working stream URLs of IP cameras: enter a camera address and it tests the known URL patterns of 3,600+ brands (RTSP, HTTP and more). Phần mềm mã nguồn mở, giấy phép MIT. Hỗ trợ: https://github.com/eduard256/Strix/issues"
+release_note = "1. Gói TOS 7 đầu tiên của Strix 2.2.0, image được cố định bằng SHA-256.</br>2. Giao diện web: http://<NAS-IP>:18096"
+important = "Limited mode: TOS forbids host networking, so only the camera address you type in is probed (no ARP or mDNS discovery). The app has no login and keeps no data. Giao diện web: http://<NAS-IP>:18096 Yêu cầu DockerEngine. Chạy bằng người dùng không phải root (65534). Copyright (c) (c) 2025 eduard256."
+
+[id-id]
+name = "Strix"
+auth = "Venel"
+descript = "Strix finds the working stream URLs of IP cameras: enter a camera address and it tests the known URL patterns of 3,600+ brands (RTSP, HTTP and more). Perangkat lunak sumber terbuka, lisensi MIT. Dukungan: https://github.com/eduard256/Strix/issues"
+release_note = "1. Paket TOS 7 pertama untuk Strix 2.2.0, image dikunci dengan SHA-256.</br>2. Antarmuka web: http://<NAS-IP>:18096"
+important = "Limited mode: TOS forbids host networking, so only the camera address you type in is probed (no ARP or mDNS discovery). The app has no login and keeps no data. Antarmuka web: http://<NAS-IP>:18096 Memerlukan DockerEngine. Berjalan sebagai pengguna non-root (65534). Copyright (c) (c) 2025 eduard256."
+
+[ar-sa]
+name = "Strix"
+auth = "Venel"
+descript = "Strix finds the working stream URLs of IP cameras: enter a camera address and it tests the known URL patterns of 3,600+ brands (RTSP, HTTP and more). برنامج مفتوح المصدر بترخيص MIT. الدعم: https://github.com/eduard256/Strix/issues"
+release_note = "1. أول حزمة TOS 7 لـ Strix 2.2.0، والصورة مثبّتة بـ SHA-256.</br>2. واجهة الويب: http://<NAS-IP>:18096"
+important = "Limited mode: TOS forbids host networking, so only the camera address you type in is probed (no ARP or mDNS discovery). The app has no login and keeps no data. واجهة الويب: http://<NAS-IP>:18096 يتطلب DockerEngine. يعمل بمستخدم غير root (65534). Copyright (c) (c) 2025 eduard256."
+
+[he-il]
+name = "Strix"
+auth = "Venel"
+descript = "Strix finds the working stream URLs of IP cameras: enter a camera address and it tests the known URL patterns of 3,600+ brands (RTSP, HTTP and more). תוכנה בקוד פתוח, רישיון MIT. תמיכה: https://github.com/eduard256/Strix/issues"
+release_note = "1. חבילת TOS 7 ראשונה של Strix 2.2.0, התמונה מקובעת באמצעות SHA-256.</br>2. ממשק אינטרנט: http://<NAS-IP>:18096"
+important = "Limited mode: TOS forbids host networking, so only the camera address you type in is probed (no ARP or mDNS discovery). The app has no login and keeps no data. ממשק אינטרנט: http://<NAS-IP>:18096 דורש DockerEngine. פועל כמשתמש שאינו root (65534). Copyright (c) (c) 2025 eduard256."

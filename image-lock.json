@@ -1,0 +1,31 @@
+{
+  "app_id": "strix",
+  "repository": "eduard256/strix",
+  "tag": "2.2.0",
+  "version": "2.2.0",
+  "revision": "",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2025 eduard256",
+  "support_url": "https://github.com/eduard256/Strix/issues",
+  "user": "65534:65534",
+  "ui": true,
+  "healthcheck": true,
+  "host_ports": [
+    18096
+  ],
+  "container_port": 4567,
+  "index_digest": "sha256:c000c723b985a5f4a98e8d738dc1b04294e6b7343fcf2576031c2732abb82789",
+  "resolved_on": "2026-12-10",
+  "registry": "https://registry-1.docker.io/v2/eduard256/strix/manifests/2.2.0",
+  "notes": "Each TOS package pins the architecture-specific OCI image manifest, not the multi-arch index. The image runs as nobody (65534, verified) and ships sh and wget; the camera database (cameras.db, 3,600+ brands) is baked into the image, so the app keeps no data of its own and the Compose has no data volume. Upstream recommends network_mode host plus NET_RAW and NET_ADMIN for ARP and mDNS discovery; TOS forbids host networking and this package drops all capabilities, so only the probing that works over ordinary TCP connections is available (limited mode).",
+  "platforms": {
+    "x86_64": {
+      "oci_architecture": "amd64",
+      "manifest_digest": "sha256:e2ad36ccb18b5e01279a478aebe5dbadde82f219666ed54a8852f3d0e259435e"
+    },
+    "aarch64": {
+      "oci_architecture": "arm64",
+      "manifest_digest": "sha256:1cf2a2c4091cf4781d91738cc040b8d2091d1af6dd9b3b2ec1c30bdd4053666d"
+    }
+  }
+}

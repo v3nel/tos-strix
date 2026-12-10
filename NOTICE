@@ -1,0 +1,16 @@
+This repository packages Strix for TerraMaster TOS 7. The packaging itself —
+Compose templates, language file, icon, build scripts and README — is
+Copyright (c) 2026 Venel and is distributed under the MIT License in the file
+LICENSE.
+
+Strix, the application this package installs, is Copyright (c) 2025 eduard256
+and is distributed under the MIT license:
+https://github.com/eduard256/Strix/blob/main/LICENSE
+
+This repository does not vendor the application. Each TOS package pulls
+eduard256/strix:2.2.0 from Docker Hub by a per-architecture SHA-256 digest
+recorded in image-lock.json.
+
+The icon in package/common/strix.svg is an original mark drawn for this TOS
+listing. It is not the upstream Strix logo. It is covered by the MIT
+License of this repository.

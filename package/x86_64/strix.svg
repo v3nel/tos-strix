@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <title>Strix</title>
+  <rect x="48" y="48" width="416" height="416" rx="96" fill="#9F1239"/>
+  <rect x="112" y="176" width="224" height="152" rx="30" fill="#FFF1F2"/>
+  <path d="M336 232l76-42v132l-76-42z" fill="#FDA4AF"/>
+  <circle cx="224" cy="252" r="38" fill="#9F1239"/>
+  <circle cx="224" cy="252" r="14" fill="#FFF1F2"/>
+  <path d="M176 360h96" stroke="#FFF1F2" stroke-width="16" stroke-linecap="round"/>
+</svg>
